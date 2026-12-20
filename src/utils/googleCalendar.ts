@@ -416,7 +416,7 @@ export async function openOrShareIcsOnDevice(
 
 const LS_GCAL_SYNC_CONFIG_KEY = 'futarical_gcal_sync_config_v1';
 export const DEFAULT_PARTNER_A_GAS_URL =
-  'https://script.google.com/macros/s/AKfycbwx2LGNbsmqB1vJrCfvWXTj8CC4DAkioE4w9G19ccib7Xz9ss6QaSlCIt5gjJXX1Ohl/exec';
+  'https://script.google.com/macros/s/AKfycbzhJ29-ZrhYlXmwDLa7DzH20bdfTBrz7sc0udxga6ODKQqVAw08AFHkWcPPFVjQAXAjfQ/exec';
 export const DEFAULT_PARTNER_B_CALENDAR_ID = 'kobayansaya1229@gmail.com';
 
 function normalizePartnerBFields(rawGasUrl?: string, rawCalId?: string): {
