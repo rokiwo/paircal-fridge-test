@@ -6,7 +6,7 @@ import {
   StampPreset,
 } from '../types/calendar';
 
-const LS_GEMINI_KEY = 'futarical_gemini_api_key_v1';
+const LS_GEMINI_KEY = 'futarical_fridgetest_gemini_api_key_v1';
 
 export function getSavedGeminiApiKey(): string {
   return localStorage.getItem(LS_GEMINI_KEY) || '';

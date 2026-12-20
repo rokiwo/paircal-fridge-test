@@ -19,20 +19,20 @@ import {
 } from './presets';
 import { getDefaultCloudCredentials } from './defaultCloud';
 
-const DB_NAME = 'FutariCalDB';
+const DB_NAME = 'FutariCalDB_FridgeTest';
 const DB_VERSION = 1;
 const STORE_NAME = 'keyval';
 
-const LS_STORE_KEY = 'futarical_store_v1';
-const LS_ENCRYPTED_KEY = 'futarical_encrypted_v1';
-const LS_PASS_HASH_KEY = 'futarical_pass_hash_v1';
-const LS_SYNC_CONFIG_KEY = 'futarical_sync_config_v1';
-const LS_ACTIVE_PARTNER_KEY = 'futarical_active_partner_v1';
-export const LS_WELCOME_PHOTO_KEY = 'paircal_welcome_photo_dedicated_v1';
-export const LS_SHARED_KEYWORD_KEY = 'futarical_shared_keyword_v1';
-export const LS_CUSTOM_KEYWORD_DEF_KEY = 'futarical_custom_keyword_def_v1';
-const IDB_AUTO_BACKUPS_KEY = 'paircal_auto_backups_v1';
-const LS_AUTO_BACKUPS_FALLBACK_KEY = 'paircal_auto_backups_fallback_v1';
+const LS_STORE_KEY = 'futarical_fridgetest_store_v1';
+const LS_ENCRYPTED_KEY = 'futarical_fridgetest_encrypted_v1';
+const LS_PASS_HASH_KEY = 'futarical_fridgetest_pass_hash_v1';
+const LS_SYNC_CONFIG_KEY = 'futarical_fridgetest_sync_config_v1';
+const LS_ACTIVE_PARTNER_KEY = 'futarical_fridgetest_active_partner_v1';
+export const LS_WELCOME_PHOTO_KEY = 'paircal_fridgetest_welcome_photo_dedicated_v1';
+export const LS_SHARED_KEYWORD_KEY = 'futarical_fridgetest_shared_keyword_v1';
+export const LS_CUSTOM_KEYWORD_DEF_KEY = 'futarical_fridgetest_custom_keyword_def_v1';
+const IDB_AUTO_BACKUPS_KEY = 'paircal_fridgetest_auto_backups_v1';
+const LS_AUTO_BACKUPS_FALLBACK_KEY = 'paircal_fridgetest_auto_backups_fallback_v1';
 const MAX_LOCAL_BACKUPS = 20;
 
 export interface LocalBackupSnapshot {

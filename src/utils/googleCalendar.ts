@@ -414,7 +414,7 @@ export async function openOrShareIcsOnDevice(
 // APIキー不要・OAuth審査不要・GeminiからのGoogleカレンダー予定も自動でペアカレに反映！
 // ============================================================================
 
-const LS_GCAL_SYNC_CONFIG_KEY = 'futarical_gcal_sync_config_v1';
+const LS_GCAL_SYNC_CONFIG_KEY = 'futarical_fridgetest_gcal_sync_config_v1';
 export const DEFAULT_PARTNER_A_GAS_URL =
   'https://script.google.com/macros/s/AKfycbzhJ29-ZrhYlXmwDLa7DzH20bdfTBrz7sc0udxga6ODKQqVAw08AFHkWcPPFVjQAXAjfQ/exec';
 export const DEFAULT_PARTNER_B_CALENDAR_ID = 'kobayansaya1229@gmail.com';
